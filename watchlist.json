@@ -1,38 +1,6 @@
 {
-  "updated_at": "2026-11-30 20:19:55",
+  "updated_at": "2026-12-01 10:18:31",
   "targets": [
-    {
-      "id": "47-123-2026-11-30-0038",
-      "from_id": "47",
-      "from_name": "DOMARADZ",
-      "to_id": "123",
-      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
-      "date": "30.11.2026",
-      "hour": "00:38",
-      "seat_threshold": 5,
-      "price_threshold": null,
-      "baseline_price": 95.0,
-      "lowest_seen_price": 95.0,
-      "current_price": 95.0,
-      "last_seats": 33,
-      "last_checked": "2026-11-29 23:37:53"
-    },
-    {
-      "id": "47-123-2026-11-30-0038",
-      "from_id": "47",
-      "from_name": "DOMARADZ",
-      "to_id": "123",
-      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
-      "date": "30.11.2026",
-      "hour": "00:38",
-      "seat_threshold": 5,
-      "price_threshold": null,
-      "baseline_price": 95.0,
-      "lowest_seen_price": 95.0,
-      "current_price": 95.0,
-      "last_seats": 33,
-      "last_checked": "2026-11-29 23:38:03"
-    },
     {
       "id": "123-47-2026-12-04-1400",
       "from_id": "123",
@@ -46,8 +14,8 @@
       "baseline_price": 95.0,
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 45,
-      "last_checked": "2026-11-30 20:17:07"
+      "last_seats": 43,
+      "last_checked": "2026-12-01 10:15:55"
     },
     {
       "id": "123-47-2026-12-04-1740",
@@ -63,7 +31,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-11-30 20:17:13"
+      "last_checked": "2026-12-01 10:16:00"
     },
     {
       "id": "47-123-2026-12-06-1718",
@@ -78,8 +46,8 @@
       "baseline_price": 95.0,
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 41,
-      "last_checked": "2026-11-30 20:17:29"
+      "last_seats": 50,
+      "last_checked": "2026-12-01 10:16:06"
     },
     {
       "id": "47-123-2026-12-07-0038",
@@ -95,7 +63,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 42,
-      "last_checked": "2026-11-30 20:17:45"
+      "last_checked": "2026-12-01 10:16:22"
     },
     {
       "id": "123-47-2026-12-11-1400",
@@ -111,7 +79,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 44,
-      "last_checked": "2026-11-30 20:18:02"
+      "last_checked": "2026-12-01 10:16:39"
     },
     {
       "id": "123-47-2026-12-11-1400",
@@ -127,7 +95,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 44,
-      "last_checked": "2026-11-30 20:18:18"
+      "last_checked": "2026-12-01 10:16:55"
     },
     {
       "id": "123-47-2026-12-11-1740",
@@ -143,7 +111,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 48,
-      "last_checked": "2026-11-30 20:18:34"
+      "last_checked": "2026-12-01 10:17:11"
     },
     {
       "id": "47-123-2026-12-13-1108",
@@ -159,7 +127,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 48,
-      "last_checked": "2026-11-30 20:18:50"
+      "last_checked": "2026-12-01 10:17:26"
     },
     {
       "id": "47-123-2026-12-13-1718",
@@ -175,7 +143,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 49,
-      "last_checked": "2026-11-30 20:19:06"
+      "last_checked": "2026-12-01 10:17:43"
     },
     {
       "id": "47-123-2026-12-14-0038",
@@ -191,7 +159,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 49,
-      "last_checked": "2026-11-30 20:19:23"
+      "last_checked": "2026-12-01 10:17:59"
     },
     {
       "id": "123-47-2026-12-18-1400",
@@ -207,7 +175,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 45,
-      "last_checked": "2026-11-30 20:19:39"
+      "last_checked": "2026-12-01 10:18:15"
     },
     {
       "id": "123-47-2026-12-18-1740",
@@ -223,7 +191,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 39,
-      "last_checked": "2026-11-30 20:19:55"
+      "last_checked": "2026-12-01 10:18:31"
     }
   ],
   "archived_targets": [
@@ -411,6 +379,40 @@
       "last_seats": 15,
       "last_checked": "2026-11-29 16:45:43",
       "archived_at": "2026-11-30 05:01:49"
+    },
+    {
+      "id": "47-123-2026-11-30-0038",
+      "from_id": "47",
+      "from_name": "DOMARADZ",
+      "to_id": "123",
+      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
+      "date": "30.11.2026",
+      "hour": "00:38",
+      "seat_threshold": 5,
+      "price_threshold": null,
+      "baseline_price": 95.0,
+      "lowest_seen_price": 95.0,
+      "current_price": 95.0,
+      "last_seats": 33,
+      "last_checked": "2026-11-29 23:37:53",
+      "archived_at": "2026-12-01 10:15:43"
+    },
+    {
+      "id": "47-123-2026-11-30-0038",
+      "from_id": "47",
+      "from_name": "DOMARADZ",
+      "to_id": "123",
+      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
+      "date": "30.11.2026",
+      "hour": "00:38",
+      "seat_threshold": 5,
+      "price_threshold": null,
+      "baseline_price": 95.0,
+      "lowest_seen_price": 95.0,
+      "current_price": 95.0,
+      "last_seats": 33,
+      "last_checked": "2026-11-29 23:38:03",
+      "archived_at": "2026-12-01 10:15:43"
     }
   ]
 }
