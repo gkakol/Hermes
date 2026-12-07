@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 05:07:46",
+  "updated_at": "2026-12-07 10:39:46",
   "targets": [
     {
       "id": "47-123-2026-12-07-0038",
@@ -31,7 +31,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-12-07 05:06:18"
+      "last_checked": "2026-12-07 10:38:14"
     },
     {
       "id": "123-47-2026-12-11-1400",
@@ -47,7 +47,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-12-07 05:06:23"
+      "last_checked": "2026-12-07 10:38:20"
     },
     {
       "id": "123-47-2026-12-11-1740",
@@ -63,7 +63,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-12-07 05:06:29"
+      "last_checked": "2026-12-07 10:38:25"
     },
     {
       "id": "47-123-2026-12-13-1108",
@@ -79,7 +79,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 42,
-      "last_checked": "2026-12-07 05:06:45"
+      "last_checked": "2026-12-07 10:38:42"
     },
     {
       "id": "47-123-2026-12-13-1718",
@@ -95,7 +95,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 48,
-      "last_checked": "2026-12-07 05:07:00"
+      "last_checked": "2026-12-07 10:38:58"
     },
     {
       "id": "47-123-2026-12-14-0038",
@@ -111,7 +111,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 47,
-      "last_checked": "2026-12-07 05:07:16"
+      "last_checked": "2026-12-07 10:39:16"
     },
     {
       "id": "123-47-2026-12-18-1400",
@@ -127,7 +127,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 44,
-      "last_checked": "2026-12-07 05:07:31"
+      "last_checked": "2026-12-07 10:39:32"
     },
     {
       "id": "123-47-2026-12-18-1740",
@@ -143,7 +143,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 34,
-      "last_checked": "2026-12-07 05:07:46"
+      "last_checked": "2026-12-07 10:39:46"
     }
   ],
   "archived_targets": [
