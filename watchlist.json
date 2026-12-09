@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 20:26:30",
+  "updated_at": "2026-12-09 05:38:35",
   "targets": [
     {
       "id": "123-47-2026-12-11-1400",
@@ -15,7 +15,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-12-08 20:25:08"
+      "last_checked": "2026-12-09 05:37:17"
     },
     {
       "id": "123-47-2026-12-11-1400",
@@ -31,7 +31,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-12-08 20:25:13"
+      "last_checked": "2026-12-09 05:37:22"
     },
     {
       "id": "123-47-2026-12-11-1740",
@@ -47,7 +47,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-12-08 20:25:18"
+      "last_checked": "2026-12-09 05:37:26"
     },
     {
       "id": "47-123-2026-12-13-1108",
@@ -63,7 +63,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 37,
-      "last_checked": "2026-12-08 20:25:31"
+      "last_checked": "2026-12-09 05:37:39"
     },
     {
       "id": "47-123-2026-12-13-1718",
@@ -78,8 +78,8 @@
       "baseline_price": 95.0,
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 48,
-      "last_checked": "2026-12-08 20:25:47"
+      "last_seats": 47,
+      "last_checked": "2026-12-09 05:37:53"
     },
     {
       "id": "47-123-2026-12-14-0038",
@@ -95,7 +95,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 43,
-      "last_checked": "2026-12-08 20:26:01"
+      "last_checked": "2026-12-09 05:38:07"
     },
     {
       "id": "123-47-2026-12-18-1400",
@@ -111,7 +111,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 43,
-      "last_checked": "2026-12-08 20:26:15"
+      "last_checked": "2026-12-09 05:38:20"
     },
     {
       "id": "123-47-2026-12-18-1740",
@@ -127,7 +127,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 32,
-      "last_checked": "2026-12-08 20:26:30"
+      "last_checked": "2026-12-09 05:38:35"
     }
   ],
   "archived_targets": [
