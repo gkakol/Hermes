@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 00:28:28",
+  "updated_at": "2026-12-12 16:35:18",
   "targets": [
     {
       "id": "47-123-2026-12-13-1108",
@@ -14,8 +14,8 @@
       "baseline_price": 95.0,
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 50,
-      "last_checked": "2026-12-12 00:27:48"
+      "last_seats": 48,
+      "last_checked": "2026-12-12 16:34:21"
     },
     {
       "id": "47-123-2026-12-13-1718",
@@ -30,8 +30,8 @@
       "baseline_price": 95.0,
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 50,
-      "last_checked": "2026-12-12 00:27:52"
+      "last_seats": 49,
+      "last_checked": "2026-12-12 16:34:33"
     },
     {
       "id": "47-123-2026-12-14-0038",
@@ -46,8 +46,8 @@
       "baseline_price": 95.0,
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 50,
-      "last_checked": "2026-12-12 00:27:57"
+      "last_seats": 48,
+      "last_checked": "2026-12-12 16:34:44"
     },
     {
       "id": "123-47-2026-12-18-1400",
@@ -63,7 +63,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 46,
-      "last_checked": "2026-12-12 00:28:14"
+      "last_checked": "2026-12-12 16:35:01"
     },
     {
       "id": "123-47-2026-12-18-1740",
@@ -78,8 +78,8 @@
       "baseline_price": 95.0,
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 43,
-      "last_checked": "2026-12-12 00:28:28"
+      "last_seats": 41,
+      "last_checked": "2026-12-12 16:35:18"
     }
   ],
   "archived_targets": [
