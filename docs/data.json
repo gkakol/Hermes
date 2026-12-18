@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 06:23:12",
+  "updated_at": "2026-12-18 12:27:15",
   "total_courses": 1463,
   "past_courses": 884,
   "future_courses": 579,
-  "sold_out_cnt": 14,
+  "sold_out_cnt": 15,
   "analytics": {
     "days": [
       "Pn",
@@ -6789,7 +6789,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 47,
+      "seats": 44,
       "is_past": false,
       "sold_out": false
     },
@@ -6801,9 +6801,9 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 7,
+      "seats": 1,
       "is_past": false,
-      "sold_out": false
+      "sold_out": true
     },
     {
       "route": "Wrocław ➔ Sanok",
@@ -6813,7 +6813,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 46,
+      "seats": 44,
       "is_past": false,
       "sold_out": false
     },
@@ -6825,7 +6825,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 38,
+      "seats": 36,
       "is_past": false,
       "sold_out": false
     },
@@ -6837,7 +6837,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 34,
+      "seats": 32,
       "is_past": false,
       "sold_out": false
     },
@@ -6849,7 +6849,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 34,
+      "seats": 31,
       "is_past": false,
       "sold_out": false
     },
@@ -6873,7 +6873,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 50,
+      "seats": 44,
       "is_past": false,
       "sold_out": false
     },
@@ -6897,7 +6897,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 13,
+      "seats": 8,
       "is_past": false,
       "sold_out": false
     },
