@@ -1,37 +1,21 @@
 {
-  "updated_at": "2026-12-18 23:04:51",
+  "updated_at": "2026-12-19 02:23:52",
   "targets": [
     {
-      "id": "123-47-2026-12-18-1400",
-      "from_id": "123",
-      "from_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
-      "to_id": "47",
-      "to_name": "DOMARADZ",
-      "date": "18.12.2026",
-      "hour": "14:00",
+      "id": "47-123-2026-12-20-1718",
+      "from_id": "47",
+      "from_name": "DOMARADZ",
+      "to_id": "123",
+      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
+      "date": "20.12.2026",
+      "hour": "17:18",
       "seat_threshold": 5,
       "price_threshold": null,
-      "baseline_price": 95,
-      "lowest_seen_price": 95,
+      "baseline_price": 95.0,
+      "lowest_seen_price": 95.0,
       "current_price": 95.0,
-      "last_seats": 35,
-      "last_checked": "2026-12-18 13:27:30"
-    },
-    {
-      "id": "123-47-2026-12-18-1740",
-      "from_id": "123",
-      "from_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
-      "to_id": "47",
-      "to_name": "DOMARADZ",
-      "date": "18.12.2026",
-      "hour": "17:40",
-      "seat_threshold": 5,
-      "price_threshold": null,
-      "baseline_price": 95,
-      "lowest_seen_price": 95,
-      "current_price": 95.0,
-      "last_seats": 19,
-      "last_checked": "2026-12-18 13:27:41"
+      "last_seats": 50,
+      "last_checked": "2026-12-19 02:23:48"
     },
     {
       "id": "47-123-2026-12-20-1718",
@@ -47,23 +31,7 @@
       "lowest_seen_price": 95.0,
       "current_price": 95.0,
       "last_seats": 50,
-      "last_checked": "2026-12-18 23:04:46"
-    },
-    {
-      "id": "47-123-2026-12-20-1718",
-      "from_id": "47",
-      "from_name": "DOMARADZ",
-      "to_id": "123",
-      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
-      "date": "20.12.2026",
-      "hour": "17:18",
-      "seat_threshold": 5,
-      "price_threshold": null,
-      "baseline_price": 95.0,
-      "lowest_seen_price": 95.0,
-      "current_price": 95.0,
-      "last_seats": 50,
-      "last_checked": "2026-12-18 23:04:51"
+      "last_checked": "2026-12-19 02:23:52"
     }
   ],
   "archived_targets": [
@@ -455,6 +423,40 @@
       "last_seats": 48,
       "last_checked": "2026-12-13 10:53:00",
       "archived_at": "2026-12-15 02:32:28"
+    },
+    {
+      "id": "123-47-2026-12-18-1400",
+      "from_id": "123",
+      "from_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
+      "to_id": "47",
+      "to_name": "DOMARADZ",
+      "date": "18.12.2026",
+      "hour": "14:00",
+      "seat_threshold": 5,
+      "price_threshold": null,
+      "baseline_price": 95,
+      "lowest_seen_price": 95,
+      "current_price": 95.0,
+      "last_seats": 35,
+      "last_checked": "2026-12-18 13:27:30",
+      "archived_at": "2026-12-19 02:23:44"
+    },
+    {
+      "id": "123-47-2026-12-18-1740",
+      "from_id": "123",
+      "from_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
+      "to_id": "47",
+      "to_name": "DOMARADZ",
+      "date": "18.12.2026",
+      "hour": "17:40",
+      "seat_threshold": 5,
+      "price_threshold": null,
+      "baseline_price": 95,
+      "lowest_seen_price": 95,
+      "current_price": 95.0,
+      "last_seats": 19,
+      "last_checked": "2026-12-18 13:27:41",
+      "archived_at": "2026-12-19 02:23:44"
     }
   ]
 }
