@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 23:48:09",
+  "updated_at": "2026-12-20 06:04:42",
   "total_courses": 1463,
-  "past_courses": 892,
-  "future_courses": 571,
-  "sold_out_cnt": 18,
+  "past_courses": 900,
+  "future_courses": 563,
+  "sold_out_cnt": 17,
   "analytics": {
     "days": [
       "Pn",
@@ -20,7 +20,7 @@
       0.0,
       1.6,
       3.9,
-      2.5,
+      2.3,
       0.0
     ]
   },
@@ -6501,9 +6501,9 @@
       "price": 120.65,
       "min_price": 107.95,
       "max_price": 120.65,
-      "seats": 2,
+      "seats": 4,
       "is_past": false,
-      "sold_out": true
+      "sold_out": false
     },
     {
       "route": "Wrocław ➔ Sanok",
@@ -6549,7 +6549,7 @@
       "price": 120.65,
       "min_price": 114.3,
       "max_price": 120.65,
-      "seats": 46,
+      "seats": 48,
       "is_past": false,
       "sold_out": false
     },
@@ -6609,7 +6609,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 46,
+      "seats": 48,
       "is_past": false,
       "sold_out": false
     },
@@ -6681,7 +6681,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 46,
+      "seats": 45,
       "is_past": false,
       "sold_out": false
     },
@@ -6693,7 +6693,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 22,
+      "seats": 21,
       "is_past": false,
       "sold_out": false
     },
@@ -6753,7 +6753,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 12,
+      "seats": 10,
       "is_past": false,
       "sold_out": false
     },
@@ -6790,7 +6790,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 35,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6802,7 +6802,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 7,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6814,7 +6814,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 38,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6826,7 +6826,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 34,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6838,7 +6838,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 40,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6850,7 +6850,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 29,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6862,7 +6862,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 28,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6874,7 +6874,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 42,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
