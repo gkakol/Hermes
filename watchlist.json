@@ -1,39 +1,6 @@
 {
-  "updated_at": "2026-12-20 22:00:06",
-  "targets": [
-    {
-      "id": "47-123-2026-12-20-1718",
-      "from_id": "47",
-      "from_name": "DOMARADZ",
-      "to_id": "123",
-      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
-      "date": "20.12.2026",
-      "hour": "17:18",
-      "seat_threshold": 5,
-      "price_threshold": null,
-      "baseline_price": 95.0,
-      "lowest_seen_price": 95.0,
-      "current_price": 95.0,
-      "last_seats": 50,
-      "last_checked": "2026-12-20 07:04:46"
-    },
-    {
-      "id": "47-123-2026-12-20-1718",
-      "from_id": "47",
-      "from_name": "DOMARADZ",
-      "to_id": "123",
-      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
-      "date": "20.12.2026",
-      "hour": "17:18",
-      "seat_threshold": 5,
-      "price_threshold": null,
-      "baseline_price": 95.0,
-      "lowest_seen_price": 95.0,
-      "current_price": 95.0,
-      "last_seats": 50,
-      "last_checked": "2026-12-20 07:04:49"
-    }
-  ],
+  "updated_at": "2026-12-21 01:44:05",
+  "targets": [],
   "archived_targets": [
     {
       "id": "123-47-2026-10-14-1400",
@@ -457,6 +424,40 @@
       "last_seats": 19,
       "last_checked": "2026-12-18 13:27:41",
       "archived_at": "2026-12-19 02:23:44"
+    },
+    {
+      "id": "47-123-2026-12-20-1718",
+      "from_id": "47",
+      "from_name": "DOMARADZ",
+      "to_id": "123",
+      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
+      "date": "20.12.2026",
+      "hour": "17:18",
+      "seat_threshold": 5,
+      "price_threshold": null,
+      "baseline_price": 95.0,
+      "lowest_seen_price": 95.0,
+      "current_price": 95.0,
+      "last_seats": 50,
+      "last_checked": "2026-12-20 07:04:46",
+      "archived_at": "2026-12-21 01:44:05"
+    },
+    {
+      "id": "47-123-2026-12-20-1718",
+      "from_id": "47",
+      "from_name": "DOMARADZ",
+      "to_id": "123",
+      "to_name": "GLIWICE Centrum Przesiadkowe ul. Składowa 8a",
+      "date": "20.12.2026",
+      "hour": "17:18",
+      "seat_threshold": 5,
+      "price_threshold": null,
+      "baseline_price": 95.0,
+      "lowest_seen_price": 95.0,
+      "current_price": 95.0,
+      "last_seats": 50,
+      "last_checked": "2026-12-20 07:04:49",
+      "archived_at": "2026-12-21 01:44:05"
     }
   ]
 }
