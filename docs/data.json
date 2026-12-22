@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 22:43:59",
+  "updated_at": "2026-12-22 03:44:23",
   "total_courses": 1463,
-  "past_courses": 909,
-  "future_courses": 554,
+  "past_courses": 918,
+  "future_courses": 545,
   "sold_out_cnt": 20,
   "analytics": {
     "days": [
@@ -6237,7 +6237,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 15,
+      "seats": 14,
       "is_past": false,
       "sold_out": false
     },
@@ -6297,7 +6297,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 46,
+      "seats": 44,
       "is_past": false,
       "sold_out": false
     },
@@ -6549,7 +6549,7 @@
       "price": 120.65,
       "min_price": 114.3,
       "max_price": 120.65,
-      "seats": 50,
+      "seats": 48,
       "is_past": false,
       "sold_out": false
     },
@@ -6574,7 +6574,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 36,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6586,7 +6586,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 20,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6598,7 +6598,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 27,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6610,7 +6610,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 22,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6622,7 +6622,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 70,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6634,7 +6634,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 26,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6646,7 +6646,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 49,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6658,7 +6658,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 42,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -6670,7 +6670,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 59,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
