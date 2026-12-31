@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30 20:55:20",
+  "updated_at": "2026-12-31 01:35:09",
   "total_courses": 1463,
-  "past_courses": 968,
-  "future_courses": 495,
+  "past_courses": 976,
+  "future_courses": 487,
   "sold_out_cnt": 24,
   "analytics": {
     "days": [
@@ -17,7 +17,7 @@
     "sold_out_rates": [
       0.0,
       5.1,
-      1.5,
+      2.8,
       1.5,
       3.9,
       2.3,
@@ -4857,7 +4857,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 49,
+      "seats": 48,
       "is_past": false,
       "sold_out": false
     },
@@ -5253,7 +5253,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 47,
+      "seats": 46,
       "is_past": false,
       "sold_out": false
     },
@@ -5325,7 +5325,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 42,
+      "seats": 41,
       "is_past": false,
       "sold_out": false
     },
@@ -5481,7 +5481,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 58,
+      "seats": 60,
       "is_past": false,
       "sold_out": false
     },
@@ -5493,7 +5493,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 63,
+      "seats": 65,
       "is_past": false,
       "sold_out": false
     },
@@ -5505,7 +5505,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 61,
+      "seats": 63,
       "is_past": false,
       "sold_out": false
     },
@@ -5517,7 +5517,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 49,
+      "seats": 51,
       "is_past": false,
       "sold_out": false
     },
@@ -5577,7 +5577,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 21,
+      "seats": 20,
       "is_past": false,
       "sold_out": false
     },
@@ -5589,7 +5589,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 53,
+      "seats": 55,
       "is_past": false,
       "sold_out": false
     },
@@ -5601,7 +5601,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 51,
+      "seats": 50,
       "is_past": false,
       "sold_out": false
     },
@@ -5625,7 +5625,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 45,
+      "seats": 43,
       "is_past": false,
       "sold_out": false
     },
@@ -5793,7 +5793,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 54,
+      "seats": 53,
       "is_past": false,
       "sold_out": false
     },
@@ -5817,7 +5817,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 56,
+      "seats": 54,
       "is_past": false,
       "sold_out": false
     },
@@ -5853,7 +5853,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 55,
+      "seats": 52,
       "is_past": false,
       "sold_out": false
     },
@@ -5865,7 +5865,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 37,
+      "seats": 36,
       "is_past": false,
       "sold_out": false
     },
@@ -5878,7 +5878,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 1,
-      "is_past": false,
+      "is_past": true,
       "sold_out": true
     },
     {
@@ -5890,7 +5890,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 60,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -5902,7 +5902,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 46,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -5914,7 +5914,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 34,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -5926,7 +5926,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 1,
-      "is_past": false,
+      "is_past": true,
       "sold_out": true
     },
     {
@@ -5938,7 +5938,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 34,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -5950,7 +5950,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 9,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -5962,7 +5962,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 42,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
