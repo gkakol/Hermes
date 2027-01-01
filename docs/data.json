@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31 21:19:31",
+  "updated_at": "2027-01-01 02:22:06",
   "total_courses": 1463,
-  "past_courses": 976,
-  "future_courses": 487,
+  "past_courses": 979,
+  "future_courses": 484,
   "sold_out_cnt": 25,
   "analytics": {
     "days": [
@@ -4905,7 +4905,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 48,
+      "seats": 47,
       "is_past": false,
       "sold_out": false
     },
@@ -5157,7 +5157,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 48,
+      "seats": 47,
       "is_past": false,
       "sold_out": false
     },
@@ -5481,7 +5481,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 66,
+      "seats": 68,
       "is_past": false,
       "sold_out": false
     },
@@ -5517,7 +5517,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 57,
+      "seats": 59,
       "is_past": false,
       "sold_out": false
     },
@@ -5589,7 +5589,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 61,
+      "seats": 63,
       "is_past": false,
       "sold_out": false
     },
@@ -5721,7 +5721,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 44,
+      "seats": 43,
       "is_past": false,
       "sold_out": false
     },
@@ -5769,7 +5769,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 58,
+      "seats": 57,
       "is_past": false,
       "sold_out": false
     },
@@ -5793,7 +5793,7 @@
       "price": 120.65,
       "min_price": 120.65,
       "max_price": 120.65,
-      "seats": 47,
+      "seats": 46,
       "is_past": false,
       "sold_out": false
     },
@@ -5842,7 +5842,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 41,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -5854,7 +5854,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 52,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
@@ -5866,7 +5866,7 @@
       "min_price": 120.65,
       "max_price": 120.65,
       "seats": 36,
-      "is_past": false,
+      "is_past": true,
       "sold_out": false
     },
     {
